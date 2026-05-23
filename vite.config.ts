@@ -10,5 +10,9 @@ export default defineConfig({
     alias: {
       "@": path.resolve(__dirname, "./src"),
     },
+    // Ensure Vite pre-bundles framer-motion for faster dev server startup
+    optimizeDeps: {
+      include: ["framer-motion"],
+    },
   },
 })

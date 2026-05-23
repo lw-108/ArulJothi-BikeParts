@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #0a0a0a; /* Deep dark background */
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+/* Smooth scroll for the whole page */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Canvas smoothing for premium look */
+canvas {
+  image-rendering: -webkit-optimize-contrast; /* Chrome */
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+}
+
+/* Fade-in animation for loading spinner */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Utility for gradient overlay (optional) */
+.bg-gradient-hero {
+  background: linear-gradient(135deg, #111111 0%, #1a1a1a 100%);
+}
